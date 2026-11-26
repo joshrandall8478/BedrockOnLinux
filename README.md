@@ -57,7 +57,7 @@ Download the file for your system from the
 | AppImage | Most Linux desktops, Steam Deck | `chmod +x BedrockOnLinux-*-x86_64.AppImage`, then run it |
 | `.deb` | Debian, Ubuntu, Mint, LMDE | `sudo apt install ./bedrock-on-linux_*_amd64.deb` |
 | `.rpm` | Fedora, Nobara | `sudo dnf install ./bedrock-on-linux-*.x86_64.rpm` |
-| Flatpak | Atomic systems such as Bazzite | `flatpak install --user ./BedrockOnLinux-*-x86_64.flatpak` |
+| Flatpak | Atomic systems such as Bazzite, Steam Deck | `flatpak install --user ./BedrockOnLinux-*-x86_64.flatpak` |
 | Nix | NixOS, or any Linux with Nix | `nix run github:Wyze3306/BedrockOnLinux` |
 
 The launcher tells you when a new version is out. The AppImage, the `.deb` and
